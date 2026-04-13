@@ -1,0 +1,3 @@
+patients_id,diagnosis,medication,dose_mg
+D001,ear_infection,amoxicillin,250
+C001,fever,paracetamol,120
